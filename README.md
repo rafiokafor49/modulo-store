@@ -1,2 +1,5 @@
 # modulo-store
-Lightweight Crystal utilities and helpers (modulo-store)
+
+Lightweight `Crystal` utilities maintained by @rafiokafor49.
+
+- Focus: Building lightweight desktop and web utilities for everyday tasks.
